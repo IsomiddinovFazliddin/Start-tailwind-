@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-Crimson: "Crimson Text", serif;
+  --font-workSans: "Work Sans", sans-serif;
+}
+@layer components {
+  .white-color {
+    @apply text-[#fff];
+  }
+  .main-color {
+    @apply text-[#000000];
+  }
+  /* --------------- */
+  .flex-still {
+    @apply mx-auto flex justify-between items-center py-[50px] gap-5;
+  }
+  .btn-still {
+    @apply font-workSans font-normal text-[20px] leading-[125%] bg-[#212529] py-2 px-[25px] rounded-[5px] cursor-pointer transition-all duration-[0.3s] ease-in-out hover:scale-[0.98];
+  }
+  .h1-still {
+    @apply font-Crimson font-bold text-[40px] leading-[125%] mb-5;
+  }
+  .p-still{
+    @apply font-workSans font-normal text-[15px] leading-[125%] mb-5;
+  }
+  .h6-still{
+    @apply font-workSans font-bold text-[16px] leading-[125%] tracking-[5px] uppercase mb-5;
+  }
+}
